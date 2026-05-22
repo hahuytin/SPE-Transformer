@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk ls *)",
+      "Bash(rtk pip *)",
+      "Bash(conda list *)",
+      "Bash(/venv/main/bin/python *)",
+      "Bash(/venv/main/bin/pip install *)",
+      "Bash(rtk read *)",
+      "WebSearch",
+      "Bash(rtk wc *)",
+      "Bash(rtk grep *)",
+      "Bash(nvidia-smi)",
+      "Bash(rtk ps *)",
+      "Bash(rtk find *)",
+      "Bash(kill 111638)",
+      "Bash(kill -9 111638)",
+      "Bash(kill -9 148913)",
+      "Bash(awk '{print $11, $12, $13, $14, $15}')",
+      "Read(//workspace/**)",
+      "Bash(tar czf *)",
+      "Bash(python *)",
+      "Bash(python3 *)",
+      "mcp__ide__getDiagnostics"
+    ]
+  }
+}

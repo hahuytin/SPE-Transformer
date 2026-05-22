@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+data/*.csv
+results/
+*.pt
+.vscode/
+.idea/
+.cursor/
+*.tex
+*.csv
+ARCHITECTURE_DETAIL.md
+CLAUDE.md
+REPORT.md
+SPEC_FINAL.md
